@@ -1,1 +1,385 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>خالد اليمني | KHALED AL-YAMANI 🇾🇪</title>
+  <meta name="description" content="الموقع الشخصي الرسمي لخالد اليمني (Khaled Al-Yamani) من اليمن - إب، صانع محتوى على TikTok يشارك اليوميات واللحظات والبثوث المباشرة." />
+  <meta name="keywords" content="خالد اليمني, خالد اليمني صانع محتوى, Khaled Al-Yamani, Khaled Al Yamani Yemen, إب, اليمن" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://khaledalkhaledi667-hash.github.io/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:locale" content="ar_YE" />
+  <meta property="og:title" content="KHALED AL-YAMANI 🇾🇪 | خالد اليمني" />
+  <meta property="og:description" content="مرحباً بك في موقعي الشخصي. أنا خالد اليمني، صانع محتوى من اليمن." />
+  <meta property="og:url" content="https://khaledalkhaledi667-hash.github.io/" />
+
+  <!-- Schema.org Person -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "خالد اليمني",
+    "alternateName": ["KHALED AL-YAMANI", "Khaled Al-Yamani", "Khaled Al Yamani", "خالد عبده"],
+    "description": "صانع محتوى من اليمن (محافظة إب) ينشر اليوميات واللحظات ويقدم البثوث المباشرة.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "إب",
+      "addressCountry": "YE"
+    },
+    "url": "https://khaledalkhaledi667-hash.github.io/",
+    "sameAs": []
+  }
+  </script>
+
+  <style>
+    :root {
+      --black: #05070c;
+      --navy: #0b192c;
+      --navy-card: #0e1726;
+      --white: #ffffff;
+      --muted: #cbd5e1;
+      --accent: #38bdf8;
+      --border: rgba(255, 255, 255, 0.14);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      background: linear-gradient(180deg, var(--navy) 0%, var(--black) 55%);
+      color: var(--white);
+      line-height: 1.85;
+      min-height: 100vh;
+    }
+
+    /* الجزء العلوي الثابت */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(5, 7, 12, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand-top {
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      color: var(--white);
+      direction: ltr;
+      text-align: left;
+    }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-lang, .nav-link {
+      border: 1px solid var(--border);
+      background: var(--navy-card);
+      color: var(--white);
+      padding: 6px 12px;
+      border-radius: 10px;
+      font-size: 13px;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .btn-lang {
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+      display: grid;
+      gap: 18px;
+    }
+
+    header.hero, section, footer {
+      background: var(--navy-card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+    }
+
+    .hero-grid {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .avatar-box {
+      width: 124px;
+      height: 124px;
+      border-radius: 50%;
+      border: 2px solid var(--accent);
+      background: rgba(56, 189, 248, 0.08);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 10px;
+      font-size: 13px;
+      color: var(--muted);
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .avatar-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: none;
+    }
+
+    .hero-title {
+      font-size: 30px;
+      font-weight: 800;
+      direction: ltr;
+      text-align: right;
+    }
+
+    .ar-name {
+      font-size: 18px;
+      color: var(--accent);
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+
+    h2 {
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: var(--accent);
+    }
+
+    .muted { color: var(--muted); }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .photo-card {
+      border: 1px dashed var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      background: rgba(11, 25, 44, 0.55);
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 10px;
+      display: none;
+      margin-bottom: 8px;
+    }
+
+    .social-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .social-btn {
+      padding: 10px 15px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--navy);
+      color: var(--white);
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .social-btn.disabled {
+      opacity: 0.75;
+      pointer-events: none;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <!-- الجزء العلوي: الاسم بالإنجليزي + علم اليمن -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-top">KHALED AL-YAMANI 🇾🇪</div>
+      <nav class="nav-controls" aria-label="التنقل السريع">
+        <a class="nav-link" href="#about" data-i18n="navAbout">من أنا</a>
+        <a class="nav-link" href="#gallery" data-i18n="navGallery">الصور</a>
+        <a class="nav-link" href="#socials" data-i18n="navSocials">الحسابات</a>
+        <a class="nav-link" href="#contact" data-i18n="navContact">التواصل</a>
+        <button class="btn-lang" id="langToggle" type="button">EN</button>
+      </nav>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <header class="hero">
+      <div class="hero-grid">
+        <div class="avatar-box" id="avatarSlot">
+          <img id="profileImg" alt="صورة خالد اليمني الشخصية" />
+          <span id="avatarPlaceholder">ضع صورتك الشخصية هنا</span>
+        </div>
+        <div style="flex: 1; min-width: 240px;">
+          <h1 class="hero-title">KHALED AL-YAMANI 🇾🇪</h1>
+          <div class="ar-name" data-i18n="arName">خالد اليمني 🇾🇪</div>
+          <p data-i18n="heroIntro">
+            مرحباً بك في موقعي الشخصي. أنا خالد اليمني، صانع محتوى من اليمن، أشارك يومياتي ولحظاتي وأنشطتي عبر منصات التواصل الاجتماعي، وأسعى إلى تقديم محتوى يعكس شخصيتي وهويتي اليمنية. هذه الصفحة هي مساحتي الرقمية للتعريف بنفسي ومشاركة حساباتي وأعمالي.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2 data-i18n="aboutTitle">من أنا؟</h2>
+      <p class="muted" data-i18n="aboutText">
+        الاسم العام: خالد اليمني 🇾🇪 — الاسم المعتمد: KHALED AL-YAMANI — البلد والمحافظة: اليمن، إب. مرجع تعريفي شخصي يعرض معلوماتي وحساباتي الرسمية.
+      </p>
+    </section>
+
+    <section id="activity">
+      <h2 data-i18n="activityTitle">نشاطي وصناعة المحتوى</h2>
+      <p class="muted" data-i18n="activityText">
+        صانع محتوى على TikTok، أشارك اليوميات والمحتوى الشخصي، وأقدم البثوث المباشرة واللحظات اليومية مع المتابعين.
+      </p>
+    </section>
+
+    <section id="gallery">
+      <h2 data-i18n="galleryTitle">الصور</h2>
+      <p class="muted" data-i18n="galleryHint">
+        معرض صور قابل للتحديث: ارفع صورك الحقيقية داخل مجلد assets/ ثم اربطها أو حدّثها من لوحة الإدارة.
+      </p>
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="photo-card">
+          <img alt="صورة 1" />
+          <div class="muted">صورة 1 — أضف وصف الصورة لاحقاً</div>
+        </div>
+        <div class="photo-card">
+          <img alt="صورة 2" />
+          <div class="muted">صورة 2 — أضف وصف الصورة لاحقاً</div>
+        </div>
+        <div class="photo-card">
+          <img alt="صورة 3" />
+          <div class="muted">صورة 3 — أضف وصف الصورة لاحقاً</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="socials">
+      <h2 data-i18n="socialsTitle">حساباتي الرسمية</h2>
+      <p class="muted" data-i18n="socialsHint">سيتم تفعيل الروابط المباشرة بمجرد إضافة حساباتك الحقيقية.</p>
+      <div class="social-list" id="socialLinks">
+        <a class="social-btn disabled" data-platform="tiktok" href="#socials">TikTok — قريباً</a>
+        <a class="social-btn disabled" data-platform="instagram" href="#socials">Instagram — قريباً</a>
+        <a class="social-btn disabled" data-platform="youtube" href="#socials">YouTube — قريباً</a>
+        <a class="social-btn disabled" data-platform="telegram" href="#socials">Telegram — قريباً</a>
+        <a class="social-btn disabled" data-platform="facebook" href="#socials">Facebook — قريباً</a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 data-i18n="contactTitle">التواصل</h2>
+      <p class="muted" data-i18n="contactText">
+        للتواصل الرسمي أو التعاون، أضف بريدك الإلكتروني أو قناة التواصل المعتمدة عند تحديث الموقع.
+      </p>
+    </section>
+
+    <footer>
+      <span class="muted" data-i18n="footerText">© KHALED AL-YAMANI 🇾🇪 — خالد اليمني</span>
+    </footer>
+  </div>
+
+  <script>
+    const i18n = {
+      en: {
+        dir: "ltr",
+        lang: "en",
+        toggle: "AR",
+        navAbout: "About",
+        navGallery: "Photos",
+        navSocials: "Socials",
+        navContact: "Contact",
+        arName: "Khaled Al-Yamani 🇾🇪",
+        heroIntro: "Welcome to my personal website. I am Khaled Al-Yamani, a content creator from Yemen, sharing my daily life, moments, and activities across social media.",
+        aboutTitle: "Who Am I?",
+        aboutText: "Public name: Khaled Al-Yamani 🇾🇪 — Location: Ibb, Yemen. A personal digital reference page.",
+        activityTitle: "Content Creation",
+        activityText: "TikTok content creator sharing daily vlogs, personal moments, and live streams.",
+        galleryTitle: "Photos",
+        galleryHint: "Photo gallery ready for your real images and captions.",
+        socialsTitle: "Official Accounts",
+        socialsHint: "Links will be activated once your official profiles are added.",
+        contactTitle: "Contact",
+        contactText: "Add your official email or contact channel when updating the site.",
+        footerText: "© KHALED AL-YAMANI 🇾🇪"
+      },
+      ar: {
+        dir: "rtl",
+        lang: "ar",
+        toggle: "EN",
+        navAbout: "من أنا",
+        navGallery: "الصور",
+        navSocials: "الحسابات",
+        navContact: "التواصل",
+        arName: "خالد اليمني 🇾🇪",
+        heroIntro: "مرحباً بك في موقعي الشخصي. أنا خالد اليمني، صانع محتوى من اليمن، أشارك يومياتي ولحظاتي وأنشطتي عبر منصات التواصل الاجتماعي، وأسعى إلى تقديم محتوى يعكس شخصيتي وهويتي اليمنية. هذه الصفحة هي مساحتي الرقمية للتعريف بنفسي ومشاركة حساباتي وأعمالي.",
+        aboutTitle: "من أنا؟",
+        aboutText: "الاسم العام: خالد اليمني 🇾🇪 — الاسم المعتمد: KHALED AL-YAMANI — البلد والمحافظة: اليمن، إب. مرجع تعريفي شخصي يعرض معلوماتي وحساباتي الرسمية.",
+        activityTitle: "نشاطي وصناعة المحتوى",
+        activityText: "صانع محتوى على TikTok، أشارك اليوميات والمحتوى الشخصي، وأقدم البثوث المباشرة واللحظات اليومية مع المتابعين.",
+        galleryTitle: "الصور",
+        galleryHint: "معرض صور قابل للتحديث: ارفع صورك الحقيقية داخل مجلد assets/ ثم اربطها أو حدّثها من لوحة الإدارة.",
+        socialsTitle: "حساباتي الرسمية",
+        socialsHint: "سيتم تفعيل الروابط المباشرة بمجرد إضافة حساباتك الحقيقية.",
+        contactTitle: "التواصل",
+        contactText: "للتواصل الرسمي أو التعاون، أضف بريدك الإلكتروني أو قناة التواصل المعتمدة عند تحديث الموقع.",
+        footerText: "© KHALED AL-YAMANI 🇾🇪 — خالد اليمني"
+      }
+    };
+
+    let currentLang = "ar";
+    const btn = document.getElementById("langToggle");
+    btn.addEventListener("click", () => {
+      currentLang = currentLang === "ar" ? "en" : "ar";
+      const pack = i18n[currentLang];
+      document.documentElement.lang = pack.lang;
+      document.documentElement.dir = pack.dir;
+      btn.textContent = pack.toggle;
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (pack[key]) el.textContent = pack[key];
+      });
+    });
+  </script>
+</body>
+</html>
 

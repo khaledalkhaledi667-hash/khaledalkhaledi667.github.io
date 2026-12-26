@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khaledalkhaledi667-hash.github.io/sitemap.xml
